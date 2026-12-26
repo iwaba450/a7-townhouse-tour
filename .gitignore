@@ -10,5 +10,11 @@
 !assets/plans/**
 !assets/sheets/
 !assets/sheets/**
+!assets/panos/
+!assets/panos/**
 !assets/video/
-!assets/video/*.mp4
+!assets/video/a7_onetake_*.mp4
+!assets/video/hls_vA/
+!assets/video/hls_vA/**
+!assets/video/hls_vB/
+!assets/video/hls_vB/**
