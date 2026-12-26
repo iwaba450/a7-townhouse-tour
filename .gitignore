@@ -1,0 +1,14 @@
+# Strictly publish ONLY static web tour files (no CAD, Python scripts, or video_frames)
+*
+!.gitignore
+!.nojekyll
+!index.html
+!assets/
+!assets/renders/
+!assets/renders/**
+!assets/plans/
+!assets/plans/**
+!assets/sheets/
+!assets/sheets/**
+!assets/video/
+!assets/video/*.mp4
